@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Little Something ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins", Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffd6e8,#fff5fa);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+
+.container{
+
+    width:100%;
+    max-width:520px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 35px rgba(0,0,0,0.15);
+
+    animation:show 1s ease;
+
+}
+
+
+@keyframes show{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+
+img{
+
+width:60%;
+max-width:230px;
+
+border-radius:20px;
+
+margin-bottom:15px;
+
+}
+
+
+.heart{
+
+font-size:35px;
+
+animation:beat 1s infinite;
+
+}
+
+
+@keyframes beat{
+
+50%{
+transform:scale(1.2);
+}
+
+}
+
+
+h1{
+
+color:#ff4d88;
+
+font-size:clamp(25px,5vw,35px);
+
+margin:15px 0;
+
+}
+
+
+p{
+
+color:#555;
+
+font-size:clamp(15px,3vw,18px);
+
+line-height:1.7;
+
+}
+
+
+button{
+
+margin-top:25px;
+
+padding:13px 30px;
+
+border:none;
+
+border-radius:30px;
+
+background:#ff4d88;
+
+color:white;
+
+font-size:17px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+
+button:hover{
+
+transform:scale(1.05);
+
+background:#ff1f6d;
+
+}
+
+
+.hidden{
+
+display:none;
+
+margin-top:20px;
+
+font-size:18px;
+
+color:#ff4d88;
+
+line-height:1.6;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+
+body{
+
+align-items:flex-start;
+
+padding:15px;
+
+}
+
+
+.container{
+
+padding:20px;
+
+border-radius:20px;
+
+}
+
+
+img{
+
+width:70%;
+
+}
+
+
+p{
+
+font-size:15px;
+
+}
+
+
+button{
+
+width:90%;
+
+}
+
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<img src="cat.jpg">
+
+
+<div class="heart">
+❤️
+</div>
+
+
+<h1>Hey You...</h1>
+
+
+<p>
+
+
+I don't know how to perfectly say this,
+
+but there is something in my heart that I want you to know...
+
+
+<br><br>
+
+
+It's been almost an year...
+
+and the strange thing is,
+
+my feelings are still the same.
+
+
+<br><br>
+
+
+Every time I think about you,
+
+I realize this is not just a small crush anymore.
+
+
+<br><br>
+
+
+I think I am truly loving you...
+
+and I don't want to hide this feeling anymore.
+
+
+<br><br>
+
+
+You became someone special to me,
+
+someone I genuinely care about.
+
+
+<br><br>
+
+
+I don't know what the future holds...
+
+but I just wanted to ask...
+
+
+</p>
+
+
+<button onclick="showMessage()">
+
+Will you be mine? ❤️
+
+</button>
+
+
+<div class="hidden" id="msg">
+
+
+Whatever your answer is,
+
+I will respect it ❤️
+
+
+<br><br>
+
+
+I just wanted you to know
+
+that someone really cares about you 😊
+
+
+</div>
+
+
+
+</div>
+
+
+
+<script>
+
+function showMessage(){
+
+document.getElementById("msg").style.display="block";
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
